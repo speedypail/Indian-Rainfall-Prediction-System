@@ -64,35 +64,33 @@ Live Telemetry: Open-Meteo Forecast & Geocoding APIs (requests)
     >pip install -r requirements.txt
 
 
-3. pip install -r requirements.txt
-
-    Create a .env file in the root directory:
+3.  Create a .env file in the root directory:
 
     GEMINI_API_KEY='your_gemini_api_key_here'
     GEMINI_MODEL='Your Gemini Model'
 
 
-4. Run the Application
+4.  Run the Application
 
     streamlit run main.py
 
 5. 💬 Example AI Assistant Queries
-Historical Trends: "What is the rainfall trend for Kerala?"
+    Historical Trends: "What is the rainfall trend for Kerala?"
 
-ML & DL Forecasting: "Predict the rainfall for the next period for Ayilam."
+    ML & DL Forecasting: "Predict the rainfall for the next period for Ayilam."
 
-Model Comparison: "Which model gives better predictions?"
+    Model Comparison: "Which model gives better predictions?"
 
-Limitations & RAG: "Why might the prediction be inaccurate?" / "How was data leakage prevented?"
+    Limitations & RAG: "Why might the prediction be inaccurate?" / "How was data leakage prevented?"
 
-Live Weather (Open-Meteo): "What is the current temperature and 7-day rainfall forecast in Trivandrum?"
+    Live Weather (Open-Meteo): "What is the current temperature and 7-day rainfall forecast in Trivandrum?"
 
-External IMD Search (Google ADK): "Are there any recent IMD rainfall alerts for Kerala?"
+    External IMD Search (Google ADK): "Are there any recent IMD rainfall alerts for Kerala?"
 
 
 ⚠️ Known Limitations
-No Live Atmospheric Inputs in ML/DL: Local models rely only on historical rainfall, coordinates, and cyclical month encodings—excluding real-time humidity, air pressure, wind speed, El Niño, and Indian Ocean Dipole (IOD) indices.
+    No Live Atmospheric Inputs in ML/DL: Local models rely only on historical rainfall, coordinates, and cyclical month encodings—excluding real-time humidity, air pressure, wind speed, El Niño, and Indian Ocean Dipole (IOD) indices.
 
-5-Year Training Window: Trained on 2021–2025 data, which limits generalization to rare, multi-decade monsoon anomalies.
+    5-Year Training Window: Trained on 2021–2025 data, which limits generalization to rare, multi-decade monsoon anomalies.
 
-Monthly Aggregation: Summing daily rainfall into monthly totals smooths out sudden single-day cloudbursts or cyclonic events.
+    Monthly Aggregation: Summing daily rainfall into monthly totals smooths out sudden single-day cloudbursts or cyclonic events.
